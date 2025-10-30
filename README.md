@@ -1,30 +1,58 @@
-Garmin Automation
+# 📦 Garmin Automation
 
-This repository automates the extraction and storage of personal Garmin Connect data for long-term health and performance analysis.
+A Python-based automation system for **Garmin Connect** that retrieves, stores, and organizes personal health and training data for long-term analysis.
 
-It is built around the unofficial python-garminconnect
- library and extends it with automated scheduling, data storage, and structured CSV output for analysis.
+This repository builds upon the excellent open-source work of [**cyberjunky**](https://github.com/cyberjunky) and his library [**python-garminconnect**](https://github.com/cyberjunky/python-garminconnect).  
+While *python-garminconnect* provides low-level API access to Garmin Connect, **Garmin Automation** extends it with automation, scheduling, and data-persistence features designed for personal analytics.
 
-Features
+---
 
-Weekly automatic data extraction from Garmin Connect (Sundays at 23:59).
+## 📖 About
 
-Retrieves both wellness data (sleep, stress, heart rate, steps, calories, body battery) and training activities (runs, rides, swims, etc.).
+Garmin Automation enables users to automatically synchronize and archive their Garmin Connect data each week for performance and wellness tracking.  
+The system is intended for **private, educational, and non-commercial use**.
 
-Appends new records to cumulative CSV files located at ~/Desktop/Garmin/data/.
+### Key Capabilities
+- **Weekly Data Extraction** – Automatically runs every Sunday 23:59 using macOS Launchd.  
+- **Dual-Data Capture** – Collects both **wellness metrics** (sleep, stress, heart rate, steps, calories, body battery) and **training activities** (runs, rides, swims).  
+- **Cumulative Storage** – Appends new records to CSV files stored locally at `~/Desktop/Garmin/data/`.  
+- **Secure Authentication** – Reads credentials from a `.env` file (excluded from version control).  
+- **Data Analysis Ready** – Produces structured CSVs compatible with **pandas**, **Power BI**, or **Streamlit** dashboards.
 
-Uses environment variables loaded from a .env file for secure credential management.
+---
 
-Designed to integrate later with data-analysis workflows (Pandas, Power BI, Streamlit, etc.).
+## 🗂️ Repository Structure
 
-This project uses an unofficial API. Frequent or high-volume requests may violate Garmin’s Terms of Service. It is intended strictly for private, educational use.
+| File | Description |
+|------|--------------|
+| `auto_garmin_weekly.py` | Main automated extraction script (runs weekly) |
+| `download_garmin_data.py` | Manual version for testing or debugging |
+| `quick_test.py` | Simple connectivity test with Garmin Connect |
+| `.env` | Credentials file (kept private; excluded via `.gitignore`) |
+| `~/Desktop/Garmin/data/` | Output folder containing wellness and activity CSVs, plus logs |
 
-Original project
+---
 
-Below this section is the unmodified README from the original repository by cyberjunky, author of the python-garminconnect library on which this automation is based.
+## ⚠️ Disclaimer
 
-All credit for the underlying API implementation goes to cyberjunky and contributors.
+This project uses an **unofficial API** through the [`python-garminconnect`](https://github.com/cyberjunky/python-garminconnect) library.  
+Frequent or high-volume requests may violate Garmin’s Terms of Service.  
+Use responsibly for **personal, non-commercial purposes only**.
 
+---
+
+## 🧩 Credits
+
+All API implementation credit belongs to [**cyberjunky**](https://github.com/cyberjunky) and the contributors of [`python-garminconnect`](https://github.com/cyberjunky/python-garminconnect).  
+Garmin Automation merely extends that foundation with local automation, data persistence, and scheduling features.
+
+---
+
+## 🔽 Original Project Documentation
+
+Below this line appears the **unmodified README** from the original repository by [**cyberjunky**](https://github.com/cyberjunky), the creator of [`python-garminconnect`](https://github.com/cyberjunky/python-garminconnect).
+
+---
 
 
 
