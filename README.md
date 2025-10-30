@@ -1,4 +1,4 @@
-# 📦 Garmin Automation
+# 📦 Garmin Automation - Still Working on it
 
 A Python-based automation system for **Garmin Connect** that retrieves, stores, and organizes personal health and training data for long-term analysis.
 
