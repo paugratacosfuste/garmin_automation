@@ -1,3 +1,33 @@
+Garmin Automation
+
+This repository automates the extraction and storage of personal Garmin Connect data for long-term health and performance analysis.
+
+It is built around the unofficial python-garminconnect
+ library and extends it with automated scheduling, data storage, and structured CSV output for analysis.
+
+Features
+
+Weekly automatic data extraction from Garmin Connect (Sundays at 23:59).
+
+Retrieves both wellness data (sleep, stress, heart rate, steps, calories, body battery) and training activities (runs, rides, swims, etc.).
+
+Appends new records to cumulative CSV files located at ~/Desktop/Garmin/data/.
+
+Uses environment variables loaded from a .env file for secure credential management.
+
+Designed to integrate later with data-analysis workflows (Pandas, Power BI, Streamlit, etc.).
+
+This project uses an unofficial API. Frequent or high-volume requests may violate Garmin’s Terms of Service. It is intended strictly for private, educational use.
+
+Original project
+
+Below this section is the unmodified README from the original repository by cyberjunky, author of the python-garminconnect library on which this automation is based.
+
+All credit for the underlying API implementation goes to cyberjunky and contributors.
+
+
+
+
 # Python: Garmin Connect
 
 The Garmin Connect API library comes with two examples:
